@@ -1,0 +1,16 @@
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Raw training dataset
+dataset/raw/
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+.DS_Store
+
+# TensorFlow temporary files
+logs/
