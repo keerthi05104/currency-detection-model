@@ -14,3 +14,6 @@ dataset/raw/
 
 # TensorFlow temporary files
 logs/
+
+# Git history backup
+.git-backup/
